@@ -25,7 +25,7 @@
     "@mui/x-data-grid-premium": "^9.19.0",
     "@mui/x-data-grid-pro": "^9.19.0",
     "@mui/x-date-pickers": "^9.19.0",
-    "@tabler/icons-react": "^3.57.0",
+    "@tabler/icons-react": "^3.59.0",
     "date-fns": "^4.4.0",
     "dayjs": "^1.11.23",
     "luxon": "^3.7.2",
